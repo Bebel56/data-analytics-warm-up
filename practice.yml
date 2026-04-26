@@ -1,0 +1,12 @@
+project:
+  name: warm_up_practice
+  version: 1.0.0
+  author: "Alexandre"
+
+tools:
+  - name: dbt
+    purpose: "sql transformation tool"
+  - name: duckdb
+    purpose: "local analytical database"
+  - name: vscode
+    purpose: "code editor with integrated terminal"
